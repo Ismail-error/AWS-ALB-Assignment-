@@ -35,47 +35,47 @@ Deploy two EC2 instances behind an Application Load Balancer (ALB). The ALB hand
 ## Screenshots
 
 ### 1. VPC Created
-![VPC Created](./screenshots/1-vpc-created.png)
+![VPC Created](./screenshots/1-vpc-created.PNG)
 *Caption: Custom VPC created with CIDR block 10.0.0.0/16*
 
 ### 2. Two Subnets Created
-![Two Subnets Created](./screenshots/2-two-subnets-created.png)
+![Two Subnets Created](./screenshots/2-two-subnets-created.PNG)
 *Caption: Public subnets created in eu-west-2a and eu-west-2b*
 
 ### 3. Internet Gateway Attached
-![IGW Attached](./screenshots/3-igw-attached.png)
+![IGW Attached](./screenshots/3-igw-attached.PNG)
 *Caption: Internet Gateway created and attached to VPC*
 
 ### 4. Route Table Configured
-![Route Table](./screenshots/4-route-table-configured.png)
+![Route Table](./screenshots/4-route-table-configured.PNG)
 *Caption: Route table with 0.0.0.0/0 route pointing to IGW, both subnets associated*
 
 ### 5. Security Groups Created
-![Security Groups](./screenshots/5-security-groups-created.png)
+![Security Groups](./screenshots/5-security-groups-created.PNG)
 *Caption: ALB-SG (HTTP from anywhere) and EC2-SG (HTTP only from ALB-SG)*
 
 ### 6. Instance A Launched
-![Instance A](./screenshots/6-instance-a-launched.png)
+![Instance A](./screenshots/6-instance-a-launched.PNG)
 *Caption: Web-Server-A launched in Public-Subnet-AZ1 (eu-west-2a) with user-data script*
 
 ### 7. Both Instances Launched
-![Both Instances](./screenshots/7-both-instances-launched.png)
+![Both Instances](./screenshots/7-both-instances-launched.PNG)
 *Caption: Web-Server-A and Web-Server-B running in different Availability Zones*
 
 ### 8. Target Group Created
-![Target Group](./screenshots/8-target-group-created.png)
+![Target Group](./screenshots/8-target-group-created.PNG)
 *Caption: Target group with both instances registered, health check configured on /*
 
 ### 9. ALB Created
-![ALB Created](./screenshots/9-alb-created.png)
+![ALB Created](./screenshots/9-alb-created.PNG)
 *Caption: Application Load Balancer created in both public subnets with ALB-SG attached*
 
 ### 10. Targets Healthy
-![Targets Healthy](./screenshots/10-targets-healthy.png)
+![Targets Healthy](./screenshots/10-targets-healthy.PNG)
 *Caption: Both instances passing health checks after ALB is active*
 
 ### 11. ALB Test Working
-![ALB Test](./screenshots/11-alb-test-working.png)
+![ALB Test](./screenshots/11-alb-test-working.PNG)
 *Caption: Browser showing content from Server A (traffic alternates between instances on refresh)*
 
 ## Testing Results
